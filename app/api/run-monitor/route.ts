@@ -25,7 +25,7 @@ export async function POST() {
         }
 
         const parsed = error
-          ? { detectedApps: [], citationOrder: [], clueDetected: false }
+          ? { detectedApps: [], citationOrder: [], clueDetected: false, links: [], clueLinked: false }
           : parseResponse(rawResponse);
 
         results.push({
@@ -37,6 +37,8 @@ export async function POST() {
           detectedApps: parsed.detectedApps,
           citationOrder: parsed.citationOrder,
           clueDetected: parsed.clueDetected,
+          links: parsed.links,
+          clueLinked: parsed.clueLinked,
         });
       }
     }

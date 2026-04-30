@@ -1,9 +1,48 @@
 import { TRACKED_APPS } from "./apps";
 
+export interface DetectedLink {
+  url: string;
+  isClue: boolean;
+  domain: string;
+}
+
 export interface ParseResult {
   detectedApps: string[];
   citationOrder: string[];
   clueDetected: boolean;
+  links: DetectedLink[];
+  clueLinked: boolean;
+}
+
+const CLUE_DOMAINS = ["helloclue.com", "clue.plus", "clueapp.com"];
+
+function extractLinks(response: string): DetectedLink[] {
+  // Match http(s) URLs — LLMs sometimes produce markdown links or bare URLs
+  const urlRegex = /https?:\/\/[^\s)\]'"<>]+/gi;
+  const matches = [...response.matchAll(urlRegex)];
+  const seen = new Set<string>();
+  const links: DetectedLink[] = [];
+
+  for (const match of matches) {
+    const rawUrl = match[0].replace(/[.,;:!?]+$/, ""); // strip trailing punctuation
+    if (seen.has(rawUrl)) continue;
+    seen.add(rawUrl);
+
+    let domain = "";
+    try {
+      domain = new URL(rawUrl).hostname.replace(/^www\./, "");
+    } catch {
+      continue;
+    }
+
+    links.push({
+      url: rawUrl,
+      domain,
+      isClue: CLUE_DOMAINS.some((d) => domain === d || domain.endsWith(`.${d}`)),
+    });
+  }
+
+  return links;
 }
 
 export function parseResponse(response: string): ParseResult {
@@ -16,7 +55,6 @@ export function parseResponse(response: string): ParseResult {
     let firstPosition = Infinity;
 
     if (app.name === "Clue") {
-      // Clue requires disambiguation: the word "clue" near an app-related term
       const clueMatches = [...lower.matchAll(/\bclue\b/g)];
       const disambiguators = ["app", "period", "tracker", "cycle", "health"];
       const otherAppNames = TRACKED_APPS.filter((a) => a.name !== "Clue").map(
@@ -37,7 +75,6 @@ export function parseResponse(response: string): ParseResult {
         }
       }
 
-      // Also check aliases
       for (const alias of app.aliases) {
         const idx = lower.indexOf(alias.toLowerCase());
         if (idx !== -1) {
@@ -46,7 +83,6 @@ export function parseResponse(response: string): ParseResult {
         }
       }
     } else {
-      // Other apps: simple case-insensitive match on name or aliases
       const candidates = [app.name, ...app.aliases];
       for (const term of candidates) {
         const idx = lower.indexOf(term.toLowerCase());
@@ -65,10 +101,13 @@ export function parseResponse(response: string): ParseResult {
 
   positionMap.sort((a, b) => a.position - b.position);
   const citationOrder = positionMap.map((p) => p.name);
+  const links = extractLinks(response);
 
   return {
     detectedApps,
     citationOrder,
     clueDetected: detectedApps.includes("Clue"),
+    links,
+    clueLinked: links.some((l) => l.isClue),
   };
 }

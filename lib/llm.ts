@@ -1,43 +1,31 @@
-import Anthropic from "@anthropic-ai/sdk";
+import { ClaudeProvider } from "./providers/claude";
+import { GeminiProvider } from "./providers/gemini";
+import { ChatGPTProvider } from "./providers/chatgpt";
+import { PerplexityProvider } from "./providers/perplexity";
 
 export interface LLMProvider {
   name: string;
+  available: boolean;
   query(prompt: string): Promise<string>;
 }
 
-export interface LLMResponse {
-  provider: string;
-  content: string;
-  error?: string;
-}
+export const ALL_PROVIDER_NAMES = ["Claude", "Gemini", "ChatGPT", "Perplexity"] as const;
+export type ProviderName = (typeof ALL_PROVIDER_NAMES)[number];
 
-const SYSTEM_PROMPT =
-  "You are a helpful assistant. Answer the user's question naturally and helpfully. If your answer would normally include app or product recommendations, please include them as you naturally would.";
+export const PROVIDER_COLORS: Record<ProviderName, string> = {
+  Claude: "#E13336",
+  Gemini: "#4285F4",
+  ChatGPT: "#10A37F",
+  Perplexity: "#6366F1",
+};
 
-class ClaudeProvider implements LLMProvider {
-  name = "Claude (claude-sonnet-4-6)";
-  private client: Anthropic;
-
-  constructor() {
-    this.client = new Anthropic({
-      apiKey: process.env.ANTHROPIC_API_KEY,
-    });
-  }
-
-  async query(prompt: string): Promise<string> {
-    const message = await this.client.messages.create({
-      model: "claude-sonnet-4-6",
-      max_tokens: 1024,
-      system: SYSTEM_PROMPT,
-      messages: [{ role: "user", content: prompt }],
-    });
-
-    const block = message.content[0];
-    if (block.type !== "text") throw new Error("Unexpected response type");
-    return block.text;
-  }
-}
-
+/** Returns only providers whose API key is present in the environment. */
 export function getProviders(): LLMProvider[] {
-  return [new ClaudeProvider()];
+  const all: LLMProvider[] = [
+    new ClaudeProvider(),
+    new GeminiProvider(),
+    new ChatGPTProvider(),
+    new PerplexityProvider(),
+  ];
+  return all.filter((p) => p.available);
 }

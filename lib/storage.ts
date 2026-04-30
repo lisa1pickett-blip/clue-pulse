@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { Category } from "./prompts";
+import { DetectedLink } from "./parser";
 
 const DATA_PATH = path.join(process.cwd(), "data", "results.json");
 
@@ -13,6 +14,8 @@ export interface PromptResult {
   detectedApps: string[];
   citationOrder: string[];
   clueDetected: boolean;
+  links: DetectedLink[];
+  clueLinked: boolean;
 }
 
 export interface RunRecord {

@@ -3,8 +3,10 @@
 import { useState, useEffect, useCallback } from "react";
 import Header from "@/components/Header";
 import Stats from "@/components/Stats";
+import ExecutiveSummary from "@/components/ExecutiveSummary";
 import SOVChart from "@/components/SOVChart";
 import CategoryBreakdown from "@/components/CategoryBreakdown";
+import ProviderBreakdown from "@/components/ProviderBreakdown";
 import PromptResults from "@/components/PromptResults";
 import RunButton from "@/components/RunButton";
 import { ResultsStore } from "@/lib/storage";
@@ -65,8 +67,7 @@ export default function Dashboard() {
                 className="inline-block w-1.5 h-1.5 rounded-full"
                 style={{ background: "#F59E0B" }}
               />
-              Prototype tracking Anthropic Claude only. Production version monitors ChatGPT,
-              Perplexity, Gemini &amp; Claude.
+              Architecture supports Claude, Gemini, ChatGPT &amp; Perplexity. Active providers depend on env keys set.
             </div>
           </div>
           <div className="flex flex-col items-start sm:items-end gap-2">
@@ -94,7 +95,10 @@ export default function Dashboard() {
           <Stats runs={runs} />
         )}
 
-        {/* Charts */}
+        {/* Executive summary */}
+        <ExecutiveSummary runs={runs} />
+
+        {/* Charts row 1 */}
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
           <div className="lg:col-span-3">
             <SOVChart runs={runs} />
@@ -103,6 +107,9 @@ export default function Dashboard() {
             <CategoryBreakdown runs={runs} />
           </div>
         </div>
+
+        {/* Provider breakdown */}
+        <ProviderBreakdown runs={runs} />
 
         {/* Prompt results */}
         <div>
