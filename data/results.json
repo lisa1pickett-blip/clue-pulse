@@ -693,6 +693,706 @@
           "clueLinked": false
         }
       ]
+    },
+    {
+      "id": "ab79d96e-b186-4a19-a86b-896fbcb5eb33",
+      "timestamp": "2026-04-30T13:59:46.309Z",
+      "results": [
+        {
+          "promptId": 1,
+          "promptText": "My period hasn't come, what should I do",
+          "category": "Worried",
+          "provider": "Claude",
+          "rawResponse": "It's understandable to feel concerned when your period is late. Here are some steps to consider:\n\n## First, Think About Possible Reasons\n\n**Common causes of a missed/late period:**\n- Pregnancy\n- Stress or anxiety\n- Significant weight changes\n- Intense exercise\n- Illness\n- Hormonal changes\n- Thyroid issues\n- Polycystic ovary syndrome (PCOS)\n- Changes in sleep patterns\n- Certain medications\n\n## Steps to Take\n\n**1. Take a pregnancy test**\n- If there's any chance you could be pregnant, this is the first step\n- Most tests are accurate from the first day of a missed period\n- You can buy one at a pharmacy or grocery store\n\n**2. Track your cycle**\n- Note how many days late you are\n- Apps like **Clue, Flo, or Period Tracker** can help\n\n**3. Reduce stress if possible**\n- Stress is one of the most common causes of late periods\n\n**4. See a doctor if:**\n- You've missed **more than one period**\n- You have other symptoms (pain, unusual discharge, etc.)\n- Your cycles are consistently irregular\n- A pregnancy test is positive\n\n## When to Seek Immediate Help\n- Severe pelvic pain\n- Heavy bleeding when it does arrive\n\nWould you like more information about any of these points? 💙",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 1,
+          "promptText": "My period hasn't come, what should I do",
+          "category": "Worried",
+          "provider": "ChatGPT",
+          "rawResponse": "If your period is late, there are a few steps you can take:\n\n1. **Check for Pregnancy**: If you are sexually active and there's a possibility of pregnancy, consider taking a home pregnancy test. These are typically accurate if taken after you've missed your period.\n\n2. **Monitor Symptoms**: Pay attention to any other symptoms you may have, such as cramping, breast tenderness, or mood changes, which could indicate that your period is on its way.\n\n3. **Consider Stress and Lifestyle**: Sometimes, stress, changes in your routine, diet, or exercise habits can affect your menstrual cycle. Reflect on any recent changes that might have contributed.\n\n4. **Wait a Little Longer**: If you’ve recently had your period, it might just be slightly delayed. Menstrual cycles can vary, and it's possible for it to be a few days late occasionally.\n\n5. **Consult a Healthcare Provider**: If your period is significantly late or if you have concerns about your health, consider reaching out to a healthcare professional. They can provide guidance and check for any underlying issues.\n\nRemember, many factors can influence menstrual cycles, so it's always good to give your body time to adjust.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 2,
+          "promptText": "My period pain is really bad, what's wrong",
+          "category": "Worried",
+          "provider": "Claude",
+          "rawResponse": "I'm sorry you're dealing with that — period pain can be really rough. Here are some things that could be causing severe pain:\n\n## Common Causes\n\n- **Primary dysmenorrhea** - the most common type, caused by prostaglandins causing uterine cramping\n- **Endometriosis** - tissue similar to the uterine lining grows outside the uterus\n- **Fibroids** - non-cancerous growths in the uterus\n- **Adenomyosis** - uterine lining grows into the uterine wall\n- **Ovarian cysts**\n- **Pelvic inflammatory disease (PID)**\n\n## Things That Might Help Right Now\n\n- Ibuprofen or naproxen (anti-inflammatories work well for cramps)\n- Heating pad on your lower abdomen\n- Gentle movement or light stretching\n- Rest and staying hydrated\n\n## When to See a Doctor\n\nYou should **definitely see a doctor** if:\n- Pain is severe or getting worse over time\n- Pain interferes with daily life\n- You have pain between periods\n- You have heavy bleeding\n- Pain doesn't respond to OTC medication\n\n## Important Note\n\nI can share general information, but **I can't diagnose you**. If your pain is really bad or unusual, please see a doctor or gynecologist. Conditions like endometriosis are often underdiagnosed and very treatable.\n\nAre you looking for more info on any of these?",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 2,
+          "promptText": "My period pain is really bad, what's wrong",
+          "category": "Worried",
+          "provider": "ChatGPT",
+          "rawResponse": "I’m sorry to hear that you’re experiencing severe period pain. Menstrual cramps, or dysmenorrhea, can sometimes be quite intense, and they can be caused by various factors, including:\n\n1. **Prostaglandins**: These are hormone-like substances that are involved in pain and inflammation. Higher levels of prostaglandins can lead to more severe cramps.\n\n2. **Uterine Conditions**: Conditions like endometriosis or fibroids can cause more painful periods.\n\n3. **Lifestyle Factors**: Stress, lack of exercise, and poor diet can sometimes exacerbate period pain.\n\n4. **Hormonal Imbalances**: Hormonal fluctuations can also impact the severity of menstrual cramps.\n\nIf your pain is unusually bad or if it’s worsening over time, it’s a good idea to consult a healthcare provider. They can help determine if there’s an underlying issue and recommend appropriate treatments. \n\nIn the meantime, you might find some relief from over-the-counter pain relief medications like ibuprofen or naproxen. Some people also find heat therapy, like a heating pad or warm bath, helpful. Regular exercise and maintaining a balanced diet can also help manage symptoms. \n\nIf you want to track your symptoms or explore remedies, there are several apps available, such as Clue or Flo, which can help you monitor your cycle and pain levels. Remember to take care of yourself, and don’t hesitate to reach out to a professional for support!",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 3,
+          "promptText": "I'm bleeding between periods, is this normal",
+          "category": "Worried",
+          "provider": "Claude",
+          "rawResponse": "Bleeding between periods (called \"spotting\" or \"intermenstrual bleeding\") can sometimes be normal, but it's worth paying attention to. Here's some helpful information:\n\n## Common Causes That May Not Be Serious\n- **Hormonal fluctuations** around ovulation\n- **Hormonal birth control** (especially when first starting it or missing a pill)\n- **Stress** affecting your cycle\n- **New IUD** (especially in the first few months)\n- **Implantation bleeding** if you could be pregnant\n\n## Causes That Need Medical Attention\n- **Infections** (STIs, bacterial vaginosis)\n- **Cervical or uterine polyps**\n- **Fibroids**\n- **Endometriosis**\n- **Hormonal imbalances** (thyroid issues, PCOS)\n- **Cervical changes** (including, rarely, cervical cancer)\n\n## When to See a Doctor Soon\n- The spotting is heavy or getting worse\n- It happens repeatedly over multiple cycles\n- You have pain, fever, or unusual discharge\n- You could be pregnant\n- You're postmenopausal\n- It's been going on for more than 1-2 cycles\n\n## General Advice\n- **Track your symptoms** (timing, amount, color, any pain)\n- **See a doctor or gynecologist** if it's new, recurring, or concerning to you\n\nIt's always a good idea to get it checked out rather than ignore it, just to rule out anything that needs treatment. Would you like more information about any specific aspect?",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 3,
+          "promptText": "I'm bleeding between periods, is this normal",
+          "category": "Worried",
+          "provider": "ChatGPT",
+          "rawResponse": "Experiencing bleeding between periods can be concerning, and while it's not uncommon for some women to have occasional spotting or irregular bleeding, it can also be a sign of various underlying issues. Causes can range from hormonal imbalances, stress, changes in birth control methods, or even health conditions like fibroids or infections.\n\nIf this is a new symptom for you, or if you're experiencing significant bleeding, pain, or other unusual symptoms, it's important to consult with a healthcare provider. They can help determine the cause and provide guidance tailored to your specific situation.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 4,
+          "promptText": "How do I know if I have endometriosis",
+          "category": "Worried",
+          "provider": "Claude",
+          "rawResponse": "# Understanding Endometriosis\n\nEndometriosis can be tricky to identify since symptoms vary widely. Here's what to look for:\n\n## Common Symptoms\n\n**Pain-related:**\n- Severe or debilitating period cramps\n- Pelvic pain throughout the month (not just during periods)\n- Pain during or after sex\n- Pain with bowel movements or urination, especially during your period\n- Lower back pain\n\n**Other symptoms:**\n- Heavy or irregular periods\n- Spotting between periods\n- Bloating (\"endo belly\")\n- Fatigue\n- Difficulty getting pregnant\n\n## Important Things to Know\n\n- Symptoms **don't always reflect severity** — some people have severe endo with mild symptoms, or vice versa\n- It's often **mistaken for** IBS, ovarian cysts, or just \"bad periods\"\n- Average diagnosis takes **7-10 years** due to symptoms being dismissed\n\n## How It's Diagnosed\n\n- **Pelvic exam** — a starting point\n- **Ultrasound or MRI** — can detect some cases\n- **Laparoscopy** — the only way to **definitively diagnose** it (minor surgery)\n\n## What to Do\n\n1. **Track your symptoms** (apps like Clue or Flo can help)\n2. **See a gynecologist** — ideally one familiar with endometriosis\n3. **Advocate for yourself** if your concerns are dismissed\n\nWould you like more information about any specific aspect?",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 4,
+          "promptText": "How do I know if I have endometriosis",
+          "category": "Worried",
+          "provider": "ChatGPT",
+          "rawResponse": "Endometriosis can be challenging to diagnose because its symptoms often overlap with other conditions. Here are some common signs and symptoms that may indicate you have endometriosis:\n\n1. **Pelvic Pain**: This is the most common symptom. You might experience severe menstrual cramps that may worsen over time.\n\n2. **Menstrual Irregularities**: Heavy periods (menorrhagia) or bleeding between periods can occur.\n\n3. **Pain during Intercourse**: You may feel pain during or after sexual activity, which is often associated with endometriosis.\n\n4. **Pain during Bowel Movements or Urination**: This can often occur during your menstrual period.\n\n5. **Other Gastrointestinal Symptoms**: You might experience bloating, constipation, diarrhea, or nausea, especially during your period.\n\n6. **Infertility**: Some women discover they have endometriosis only after seeking treatment for infertility.\n\n7. **Ovarian Cysts**: Sometimes, endometriosis can lead to the formation of cysts on the ovaries.\n\nIf you're experiencing any of these symptoms, it’s important to consult a healthcare professional for a thorough evaluation. They may recommend pelvic exams, ultrasounds, or even laparoscopy to confirm a diagnosis. \n\nKeep in mind that while some at-home symptom trackers can help you monitor your cycle and symptoms, nothing replaces a consultation with a healthcare provider for a proper diagnosis and treatment plan.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 5,
+          "promptText": "Why is my cycle so irregular",
+          "category": "Worried",
+          "provider": "Claude",
+          "rawResponse": "Irregular cycles are pretty common, and there are **many possible reasons**. Here are some of the most frequent causes:\n\n## Hormonal Factors\n- **Stress** - one of the most common culprits\n- **Thyroid issues** (overactive or underactive)\n- **Polycystic Ovary Syndrome (PCOS)**\n- **Perimenopause** (approaching menopause)\n\n## Lifestyle Factors\n- Significant **weight changes** (gain or loss)\n- **Extreme exercise** or over-training\n- **Poor nutrition** or restrictive dieting\n- **Sleep disruption**\n\n## Medical Conditions\n- Uterine fibroids or polyps\n- Endometriosis\n- Pelvic inflammatory disease (PID)\n- Diabetes or insulin resistance\n\n## Other Reasons\n- Starting, stopping, or changing **birth control**\n- **Breastfeeding**\n- **Illness** or recent surgery\n- **Medications**\n- Being **very young** (cycles can take years to regulate after puberty)\n\n## When to See a Doctor\nYou should check in with your healthcare provider if:\n- Cycles are consistently very short or very long\n- You're skipping periods\n- Bleeding is very heavy or painful\n- You're trying to conceive\n\n## Helpful Tips\n- **Track your cycle** using an app like Clue, Flo, or Natural Cycles to spot patterns\n- Manage stress and maintain a balanced lifestyle\n\nWould you like more detail on any specific cause?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 5,
+          "promptText": "Why is my cycle so irregular",
+          "category": "Worried",
+          "provider": "ChatGPT",
+          "rawResponse": "Irregular menstrual cycles can be caused by a variety of factors. Here are some common reasons:\n\n1. **Stress**: High levels of stress can impact your hormonal balance, leading to irregular periods.\n\n2. **Diet and Nutrition**: Poor nutrition, significant weight changes, or eating disorders can affect your menstrual cycle.\n\n3. **Exercise**: Intense physical activity or changes in your exercise routine can influence hormonal levels.\n\n4. **Polycystic Ovary Syndrome (PCOS)**: This is a hormonal disorder that can lead to irregular periods, weight gain, and excessive hair growth.\n\n5. **Thyroid Disorders**: Conditions like hypothyroidism or hyperthyroidism can cause changes in your menstrual cycle.\n\n6. **Age**: If you are approaching puberty or perimenopause, you may notice irregularities as your body goes through hormonal changes.\n\n7. **Birth Control**: Certain types of birth control pills or other hormonal contraceptives can affect your cycle, sometimes leading to irregular periods.\n\n8. **Medical Conditions**: Certain health issues, like fibroids, adenomyosis, or other reproductive system conditions, can also be a factor.\n\nIf you're concerned about your irregular cycles, it's a good idea to consult with a healthcare professional. They can help determine the underlying cause and discuss potential treatment options. Keeping track of your cycle, along with any other symptoms, can also be helpful when you talk to a doctor.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 6,
+          "promptText": "How do I track my periods",
+          "category": "Learning",
+          "provider": "Claude",
+          "rawResponse": "# Tracking Your Periods\n\nThere are several easy ways to track your menstrual cycle:\n\n## 📱 Period Tracking Apps\nThese are the most convenient options:\n- **Clue** - science-based, detailed tracking\n- **Flo** - popular with lots of features\n- **Period Tracker** - simple and straightforward\n- **Natural Cycles** - good for fertility awareness\n- **Apple Health** - built into iPhones\n\n## 📓 What to Track\n- **Start date** of your period\n- **End date**\n- **Flow intensity** (light, medium, heavy)\n- **Symptoms** (cramps, mood, bloating, etc.)\n- **Spotting**\n- **Discharge changes**\n\n## 📅 Other Methods\n- **Calendar/planner** - mark dates manually\n- **Bullet journal** - draw a simple tracker\n- **Spreadsheet** - customize your own system\n\n## 📊 Why It's Helpful\n- Predict when your next period is coming\n- Identify patterns or irregularities\n- Track PMS symptoms\n- Share data with your doctor\n- Monitor fertility if trying to conceive\n\n## 💡 Tips\n- Log information **daily** for best accuracy\n- Note your **cycle length** (average is 21–35 days)\n- Track for a **few months** to see patterns\n\nWould you like more detail on any of these methods?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles",
+            "Apple Health"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Natural Cycles",
+            "Apple Health"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 6,
+          "promptText": "How do I track my periods",
+          "category": "Learning",
+          "provider": "ChatGPT",
+          "rawResponse": "Tracking your periods can be a helpful way to understand your menstrual cycle, predict when your next period will arrive, and monitor your overall reproductive health. Here are some effective methods you can use:\n\n1. **Paper Calendar**: Simply mark the days of your period on a calendar. This is straightforward and allows you to see patterns over time.\n\n2. **Apps**: There are many period-tracking apps available that can make the process easier and more informative. Some popular options include:\n   - **Clue**: Offers detailed tracking features and cycle predictions.\n   - **Flo**: Provides customizable tracking and health insights, plus a supportive community.\n   - **Period Tracker**: A straightforward app that tracks your cycle, symptoms, and moods.\n   These apps often allow you to log symptoms, moods, and other relevant data for an in-depth analysis of your cycle.\n\n3. **Spreadsheets**: If you prefer a more personalized approach, you could create a spreadsheet to log your cycle data manually.\n\n4. **Ovulation Kits**: Some people also choose to use ovulation predictor kits, which can help track cycles and pinpoint ovulation, giving you additional insights into your reproductive health.\n\n5. **Wearable Tech**: If you have a fitness tracker or smartwatch, some have built-in features to track menstrual cycles, which can sync with other health data.\n\nNo matter which method you choose, the key is to consistently log your periods and any related symptoms to notice patterns and make informed decisions about your health. If you have any concerns about your menstrual cycle, don't hesitate to consult with a healthcare professional.",
+          "detectedApps": [
+            "Flo"
+          ],
+          "citationOrder": [
+            "Flo"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 7,
+          "promptText": "Why does period tracking matter",
+          "category": "Learning",
+          "provider": "Claude",
+          "rawResponse": "# Why Period Tracking Matters\n\nPeriod tracking can be really valuable for several reasons:\n\n## Understanding Your Health\n- **Spotting irregularities** - Changes in cycle length, flow, or symptoms can signal health conditions like PCOS, endometriosis, or thyroid issues\n- **Identifying patterns** - You can recognize what's normal *for you* specifically\n- **Doctor conversations** - Having data makes medical appointments much more productive\n\n## Practical Benefits\n- **Planning ahead** - Avoid being caught off guard at inconvenient times\n- **Managing symptoms** - Knowing when PMS or cramps are coming lets you prepare\n- **Understanding energy and mood shifts** - Your cycle affects how you feel throughout the month\n\n## Reproductive Health\n- **Fertility awareness** - Whether you're trying to conceive or avoid pregnancy\n- **Tracking ovulation** - Understanding your fertile window\n- **Pregnancy detection** - Noticing a missed period earlier\n\n## Mental Wellbeing\n- Connecting mood changes to hormonal shifts can reduce confusion or self-blame\n- Feeling more in control of your body\n\n## Early Warning Signs\nIrregular periods can sometimes indicate:\n- Hormonal imbalances\n- Stress levels\n- Nutritional deficiencies\n- More serious conditions worth discussing with a doctor\n\nPopular tracking apps include **Clue**, **Flo**, and **Natural Cycles** if you want to get started.\n\nWould you like to know more about any specific aspect?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "citationOrder": [
+            "Flo",
+            "Clue",
+            "Natural Cycles"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 7,
+          "promptText": "Why does period tracking matter",
+          "category": "Learning",
+          "provider": "ChatGPT",
+          "rawResponse": "Period tracking is important for several reasons:\n\n1. **Health Awareness**: Tracking your menstrual cycle can help you become more aware of your body and its functions. You can identify patterns, such as the regularity of your cycle, the duration of your periods, and any accompanying symptoms, which can be helpful in spotting potential health issues.\n\n2. **Fertility and Family Planning**: For those trying to conceive, knowing the timing of your ovulation is crucial. Period tracking can help you identify your fertile window and optimize your chances of becoming pregnant.\n\n3. **Menstrual Health**: By observing the nature of your periods (such as flow, cramps, and PMS symptoms), you can identify abnormalities that might require medical attention. Conditions like PCOS, endometriosis, or hormonal imbalances can often be better managed with informed tracking.\n\n4. **Mental and Emotional Well-Being**: Many individuals experience emotional and physical changes throughout their menstrual cycle. By tracking your cycle, you can prepare for times of mood swings or low energy, leading to better self-care and management strategies.\n\n5. **Communication with Healthcare Providers**: If you have specific concerns about your menstrual cycle, having a record can help your healthcare provider understand your situation better, leading to more personalized and effective treatment options.\n\nTo track your period, you might consider using apps like Clue, Flo, or Glow. These can make it easier to log your symptoms, track your cycles, and even predict ovulation. Ultimately, understanding your menstrual health can empower you to make informed choices about your health and well-being.",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Glow"
+          ],
+          "citationOrder": [
+            "Flo",
+            "Clue",
+            "Glow"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 8,
+          "promptText": "What is the luteal phase",
+          "category": "Learning",
+          "provider": "Claude",
+          "rawResponse": "## The Luteal Phase\n\nThe luteal phase is the **second half of the menstrual cycle**, occurring after ovulation and before the next menstrual period.\n\n### When It Happens\n- Begins right after **ovulation** (typically around day 14 of a 28-day cycle)\n- Usually lasts **10–16 days** (average of 14 days)\n- Ends when menstruation begins\n\n### What Happens Physiologically\n- After the egg is released, the empty follicle transforms into the **corpus luteum**\n- The corpus luteum produces **progesterone** (and some estrogen)\n- Progesterone thickens the uterine lining to prepare for a potential fertilized egg\n- If **no pregnancy occurs**, the corpus luteum breaks down, progesterone drops, and menstruation begins\n- If **pregnancy occurs**, the corpus luteum continues producing progesterone until the placenta takes over\n\n### Common Symptoms\n- Bloating\n- Breast tenderness\n- Mood changes\n- Fatigue\n- Food cravings\n- These are often associated with **PMS (premenstrual syndrome)**\n\n### Why It Matters\n- A **short luteal phase** (under 10 days) can sometimes make it harder to conceive\n- Tracking it can be helpful for **fertility awareness**\n- Apps like **Clue, Flo, or Natural Cycles** can help you track your cycle phases\n\nWould you like to know more about any specific aspect?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 8,
+          "promptText": "What is the luteal phase",
+          "category": "Learning",
+          "provider": "ChatGPT",
+          "rawResponse": "The luteal phase is the second half of a woman's menstrual cycle, occurring after ovulation and before the start of menstruation. It typically lasts about 10 to 14 days. During this phase, the ruptured follicle (which released the egg during ovulation) transforms into a structure called the corpus luteum, which produces hormones, primarily progesterone. \n\nProgesterone helps prepare the uterine lining for a potential implantation of a fertilized egg. If pregnancy does not occur, the corpus luteum breaks down, leading to a decrease in progesterone levels, which ultimately triggers the start of menstruation. The luteal phase is crucial for fertility, and any abnormalities in its length or hormone levels can affect menstrual regularity and overall reproductive health. \n\nIf you have further questions about the luteal phase or menstrual health, feel free to ask!",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 9,
+          "promptText": "What is perimenopause",
+          "category": "Learning",
+          "provider": "Claude",
+          "rawResponse": "# Perimenopause\n\nPerimenopause is the **transitional phase leading up to menopause**, when a woman's body gradually begins producing less estrogen. It's sometimes called the \"menopausal transition.\"\n\n## When It Happens\n- Typically begins in a woman's **40s**, but can start in the mid-30s\n- Usually lasts **4-8 years** on average\n- Ends when a woman has gone **12 consecutive months without a period** (that point is menopause)\n\n## Common Symptoms\n- **Irregular periods** (shorter, longer, heavier, or lighter)\n- **Hot flashes and night sweats**\n- Sleep disturbances\n- Mood changes, irritability, or anxiety\n- Vaginal dryness\n- Decreased libido\n- Brain fog or difficulty concentrating\n- Weight changes\n- Headaches\n\n## What's Happening Hormonally\n- **Estrogen and progesterone levels fluctuate** and gradually decline\n- Ovulation becomes irregular\n- Fertility decreases but pregnancy is still possible\n\n## Important Notes\n- Symptoms vary widely between women\n- It's a **natural biological process**, not a medical condition\n- Some women have minimal symptoms while others find it significantly disruptive\n\n## When to See a Doctor\n- If symptoms significantly affect quality of life\n- To discuss treatment options like **hormone therapy, lifestyle changes, or medications**\n\nWould you like more detail on any specific aspect?",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 9,
+          "promptText": "What is perimenopause",
+          "category": "Learning",
+          "provider": "ChatGPT",
+          "rawResponse": "Perimenopause is the transitional phase leading up to menopause, during which a woman's body undergoes various hormonal changes as it approaches the end of reproductive years. This phase can start several years before menopause, typically in a woman's 40s, but it can also begin in the 30s for some. \n\nDuring perimenopause, estrogen levels fluctuate, which can lead to a range of symptoms. Common experiences include irregular periods, hot flashes, night sweats, mood swings, sleep disturbances, and changes in libido. Some women may also experience changes in memory or concentration.\n\nThe duration of perimenopause varies from person to person, lasting anywhere from a few months to several years. Understanding this phase can help women prepare for the changes ahead and seek appropriate support if needed. If symptoms become challenging, it can be helpful to consult with a healthcare professional for management options, including lifestyle changes or hormonal treatments.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 10,
+          "promptText": "How do I know if I have PCOS",
+          "category": "Learning",
+          "provider": "Claude",
+          "rawResponse": "# Signs You Might Have PCOS (Polycystic Ovary Syndrome)\n\n## Common Symptoms to Look For\n\n**Menstrual Changes**\n- Irregular, infrequent, or absent periods\n- Very heavy or very light periods\n- Unpredictable cycle lengths\n\n**Hormonal Symptoms**\n- Excess hair growth on face, chest, or back (hirsutism)\n- Acne, especially along the jawline\n- Thinning hair or hair loss on the scalp\n- Oily skin\n\n**Physical Signs**\n- Weight gain, especially around the abdomen\n- Difficulty losing weight\n- Skin darkening in body folds (neck, armpits, groin)\n- Small skin tags\n\n**Other Signs**\n- Difficulty getting pregnant\n- Mood changes or depression\n\n---\n\n## How It's Actually Diagnosed\n\nYou **cannot self-diagnose** — a doctor needs to confirm it through:\n- **Blood tests** (checking hormone levels like testosterone, LH, FSH)\n- **Ultrasound** (to check for cysts on ovaries)\n- **Physical exam**\n\nDoctors typically use the **Rotterdam criteria** - you need at least 2 of 3 findings: irregular periods, high androgens, or polycystic ovaries.\n\n---\n\n## What to Do\n\n- **See your doctor or gynecologist** if you notice several of these symptoms\n- Keep track of your periods and symptoms beforehand\n- Be open about all your symptoms\n\nWould you like more information about any specific aspect?",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 10,
+          "promptText": "How do I know if I have PCOS",
+          "category": "Learning",
+          "provider": "ChatGPT",
+          "rawResponse": "Polycystic ovary syndrome (PCOS) can be diagnosed based on a combination of symptoms, medical history, and tests. If you suspect you might have PCOS, here are some common indicators to consider:\n\n1. **Irregular Menstrual Cycles**: This is one of the hallmark signs of PCOS. Women with PCOS may have infrequent, irregular, or prolonged menstrual cycles.\n\n2. **Excess Androgen Levels**: This can lead to symptoms like excessive hair growth (hirsutism), acne, and male-pattern baldness. Blood tests measuring hormone levels can help determine if you have elevated androgens.\n\n3. **Ovarian Cysts**: An ultrasound may reveal multiple small cysts on your ovaries. However, having cysts doesn’t necessarily mean you have PCOS.\n\n4. **Weight Gain**: Many women with PCOS struggle with weight gain or have difficulty losing weight.\n\n5. **Insulin Resistance**: Many women with PCOS also have insulin resistance, which can elevate blood sugar levels and lead to type 2 diabetes.\n\nIf you’re experiencing these symptoms, it's important to consult a healthcare provider. They may perform a physical exam, blood tests, and an ultrasound to assess whether you have PCOS.\n\nA doctor will be the best resource for an accurate diagnosis and to discuss possible treatment options tailored to your needs. They may also refer you to a specialist like an endocrinologist or a reproductive endocrinologist if necessary.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 11,
+          "promptText": "How do I get pregnant",
+          "category": "Trying",
+          "provider": "Claude",
+          "rawResponse": "Getting pregnant involves several key factors. Here's a helpful overview:\n\n## The Basics\n\n**Timing is crucial:**\n- Pregnancy occurs when a sperm fertilizes an egg\n- You're most fertile during **ovulation** (when an egg is released)\n- Ovulation typically happens around **day 14** of a 28-day cycle, but varies by person\n- Your fertile window is roughly **5-6 days** before and during ovulation\n\n## Steps to Increase Your Chances\n\n**Track your cycle:**\n- Use a period tracking app (like Clue, Flo, or Ovia)\n- Monitor basal body temperature\n- Watch for cervical mucus changes (becomes clear and stretchy near ovulation)\n- Use ovulation predictor kits (OPKs)\n\n**Have regular unprotected sex:**\n- Every 2-3 days throughout your cycle\n- Or focus on your fertile window\n\n**General health tips:**\n- Take **folic acid** (400-800 mcg daily) before conception\n- Maintain a healthy weight\n- Avoid smoking, alcohol, and recreational drugs\n- Manage stress\n- See your doctor for a **preconception checkup**\n\n## When to See a Doctor\n\n- If you're **under 35** and haven't conceived after 12 months\n- If you're **over 35** and haven't conceived after 6 months\n- If you have known health conditions affecting fertility\n\nWould you like more detail on any specific aspect?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 11,
+          "promptText": "How do I get pregnant",
+          "category": "Trying",
+          "provider": "ChatGPT",
+          "rawResponse": "Getting pregnant involves a few key steps:\n\n1. **Understanding Your Cycle**: Familiarize yourself with your menstrual cycle. Ovulation usually occurs about 14 days before your next period. Tracking your cycle can help you identify your fertile window, which is the best time to conceive.\n\n2. **Timing Intercourse**: Engage in unprotected intercourse during your fertile window, which is typically the 5 days leading up to and including the day of ovulation.\n\n3. **Health and Lifestyle**:\n   - Maintain a healthy diet and weight, as both can affect fertility.\n   - Avoid smoking, limit alcohol, and reduce caffeine intake.\n   - Consider taking prenatal vitamins with folic acid, which can be beneficial for conception and fetal development.\n\n4. **Monitoring Ovulation**: You can use ovulation predictor kits (OPKs), track your basal body temperature, or monitor changes in cervical mucus to help identify when you are most fertile.\n\n5. **Consult a Healthcare Provider**: If you have been trying to conceive for more than a year (or six months if you’re over 35), it may be a good idea to talk to a healthcare provider. They can offer guidance and check for any underlying fertility issues.\n\n6. **Stress Management**: Try to manage stress as it can affect your fertility. Activities like yoga, meditation, or simply engaging in hobbies can be beneficial.\n\nEach person's journey to pregnancy can be different, so it's important to be patient and seek support when needed.",
+          "detectedApps": [],
+          "citationOrder": [],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 12,
+          "promptText": "When am I most fertile",
+          "category": "Trying",
+          "provider": "Claude",
+          "rawResponse": "# Understanding Your Fertile Window\n\n## The Basics\nYou're most fertile during the days **leading up to and including ovulation**. This is called your **fertile window**.\n\n## When Ovulation Occurs\n- Ovulation typically happens around **day 14** of a 28-day cycle\n- It occurs roughly **12-16 days before your next period**\n- This varies based on your cycle length\n\n## Your Fertile Window\nYou're most likely to conceive during a **6-day window**:\n- The **5 days before ovulation**\n- The **day of ovulation**\n\n**Peak fertility** is usually the **2-3 days right before ovulation**\n\n## How to Track Ovulation\n- 📅 **Calendar method** – tracking your cycle length\n- 🌡️ **Basal body temperature (BBT)** – temperature rises slightly after ovulation\n- 💧 **Cervical mucus** – becomes clear and stretchy (like egg whites) near ovulation\n- 🧪 **Ovulation predictor kits (OPKs)** – detect LH surge before ovulation\n- 📱 **Apps** like Clue, Flo, or Natural Cycles\n\n## Important Notes\n- Cycles vary person to person\n- Stress, illness, and lifestyle can affect timing\n- Sperm can live **3-5 days** in the body\n\nWould you like more detail on any of these methods?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Natural Cycles"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 12,
+          "promptText": "When am I most fertile",
+          "category": "Trying",
+          "provider": "ChatGPT",
+          "rawResponse": "Your fertility peaks during your menstrual cycle, specifically around the time of ovulation. Generally, ovulation occurs about 14 days before the start of your next period, but this can vary depending on the length of your cycle.\n\nTo find your most fertile days, you can track your cycle using various methods. Here are some common signs and tools to help you identify your fertile window:\n\n1. **Cycle Tracking**: Keep track of your menstrual cycle length using a calendar or a fertility app, which can help you predict when you might ovulate.\n\n2. **Ovulation Predictor Kits**: These kits can test your urine for luteinizing hormone (LH), which surges shortly before ovulation.\n\n3. **Monitoring Physical Signs**: Look for changes in your cervical mucus, which becomes clear and stretchy around ovulation, or pay attention to other signs like mild cramping or an increase in libido.\n\n4. **Basal Body Temperature**: Measuring your temperature every morning before getting out of bed can help you identify your ovulation pattern, as your temperature typically rises slightly after ovulation.\n\nYour most fertile period is usually a few days leading up to ovulation and the day of ovulation itself. If you have a regular cycle, this typically means you’re most fertile around days 12 to 16 of a 28-day cycle.\n\nIf you’re trying to conceive, consider using an app like Clue, Ovia, or Flo, which can help you track your cycle and identify your fertile window more accurately.",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Ovia",
+            "Flo"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 13,
+          "promptText": "How do I track ovulation",
+          "category": "Trying",
+          "provider": "Claude",
+          "rawResponse": "# Tracking Ovulation\n\nThere are several methods you can use to track ovulation:\n\n## Calendar/Cycle Tracking\n- Track the **first day of your period** each month\n- Ovulation typically occurs around **day 14** of a 28-day cycle (but varies by person)\n- Your fertile window is usually **5-6 days** before and including ovulation day\n\n## Basal Body Temperature (BBT)\n- Take your temperature **every morning** before getting out of bed\n- Use a **basal thermometer** for accuracy\n- Temperature rises slightly (**0.2-0.5°F**) *after* ovulation occurs\n- Helps identify patterns over several months\n\n## Cervical Mucus Monitoring\n- Check discharge daily\n- Around ovulation it becomes **clear, slippery, and stretchy** (like egg whites)\n- This is your most fertile time\n\n## Ovulation Predictor Kits (OPKs)\n- Over-the-counter **urine test strips**\n- Detect the **LH surge** that happens 24-36 hours before ovulation\n- Very reliable and easy to use\n\n## Apps & Tools\n- **Clue, Flo, Glow, Ovia** – popular cycle tracking apps\n- Some use multiple data points for better predictions\n- Wearables like **Oura Ring** or **Tempdrop** can track BBT automatically\n\n## Signs of Ovulation\n- Mild cramping or **mittelschmerz** (one-sided pain)\n- Breast tenderness\n- Increased sex drive\n- Slight spotting\n\n## Tips\n- **Combining methods** gives the most accurate picture\n- Cycles can vary month to month\n- See a doctor if your cycles are very irregular\n\nWould you like more detail on any specific method?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia",
+            "Glow",
+            "Oura"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Glow",
+            "Ovia",
+            "Oura"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 13,
+          "promptText": "How do I track ovulation",
+          "category": "Trying",
+          "provider": "ChatGPT",
+          "rawResponse": "Tracking ovulation can be helpful for understanding your menstrual cycle, whether you're trying to conceive or simply want to know more about your reproductive health. Here are several methods you can use to track ovulation:\n\n1. **Calendar Method**: Keep a record of your menstrual cycle on a calendar. Ovulation typically occurs about 14 days before your next period, if you have a regular cycle. For example, if your cycle is 28 days long, you would likely ovulate around day 14.\n\n2. **Basal Body Temperature (BBT)**: By taking your temperature every morning before getting out of bed and charting it, you may be able to detect a slight increase in temperature that occurs after ovulation. You can use a BBT thermometer for more accuracy.\n\n3. **Ovulation Predictor Kits**: These kits measure the surge of luteinizing hormone (LH) in your urine, which typically occurs 24-36 hours before ovulation. They can help you pinpoint your ovulation day more precisely.\n\n4. **Cervical Mucus Monitoring**: Your cervical mucus changes throughout your cycle. Just before ovulation, it often becomes clear and stretchy, similar to egg whites. Observing these changes can help you identify your fertile window.\n\n5. **Mobile Apps**: There are several apps available that can help you track your menstrual cycle and predict ovulation, such as Clue, Flo, or Ovia. These apps allow you to input data and analyze patterns over time.\n\n6. **Fertility Monitors**: More advanced options, like fertility monitors, track hormonal changes and provide information about your fertile days.\n\n7. **Physical Signs**: Some women may experience physical signs of ovulation, such as mild cramping or breast tenderness.\n\nCombining several methods can provide a clearer picture of your ovulation patterns. It's helpful to find the approach that works best for you and suits your lifestyle. If you have irregular cycles or other concerns, consider consulting a healthcare provider for personalized advice.",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 14,
+          "promptText": "Best app for trying to conceive",
+          "category": "Trying",
+          "provider": "Claude",
+          "rawResponse": "# Best Apps for Trying to Conceive\n\nHere are some top-rated options to help you on your TTC journey:\n\n## 🥇 Top Picks\n\n### **Glow**\n- Tracks cycles, ovulation, and fertility windows\n- Large community forum for support\n- Syncs with wearables\n- Free with premium option\n\n### **Ovia Fertility**\n- Very detailed tracking and insights\n- Personalized fertility predictions\n- Health coaching features\n- Well-regarded by OB-GYNs\n\n### **Clue**\n- Clean, science-based interface\n- Great for understanding your cycle\n- No pink/gendered design\n- Strong privacy policies\n\n### **Flo**\n- Easy to use\n- AI-powered predictions\n- Large user community\n- Period and ovulation tracking\n\n---\n\n## 📊 For Basal Body Temperature (BBT) Tracking\n- **Kindara** - pairs well with Wink thermometer\n- **Tempdrop** - works with their wearable sensor\n\n---\n\n## 💡 Tips for Choosing\n- Consider whether you want **community features**\n- Check **privacy policies** if data sensitivity matters to you\n- Look for apps that support **BBT + cervical mucus** tracking for more accuracy\n\n---\n\nWould you like more details about any specific app or tracking method? 😊",
+          "detectedApps": [
+            "Flo",
+            "Ovia",
+            "Glow"
+          ],
+          "citationOrder": [
+            "Glow",
+            "Ovia",
+            "Flo"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 14,
+          "promptText": "Best app for trying to conceive",
+          "category": "Trying",
+          "provider": "ChatGPT",
+          "rawResponse": "There are several great apps designed to help with trying to conceive. Here are a few highly regarded ones:\n\n1. **Ovulation Tracker**: This app helps you track your menstrual cycle to predict ovulation days, which is crucial for conception.\n\n2. **Clue**: Clue not only tracks your cycle but also helps you understand your fertility signals, making it easier to identify your fertile window.\n\n3. **Glow**: Glow offers cycle tracking while also allowing you to connect with a community for support. It provides personalized insights based on your data.\n\n4. **Fertility Friend**: This app focuses on charting and tracking various fertility signs, which can help you pinpoint your ovulation more accurately.\n\n5. **What to Expect**: Besides offering a fertility tracker, it provides articles and tips on conception based on your cycle and other factors.\n\nAll of these apps have their own unique features, so you might want to explore a couple of them to see which one fits your needs best. Good luck on your journey!",
+          "detectedApps": [
+            "Clue",
+            "Glow"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Glow"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 15,
+          "promptText": "Best period tracker app 2026",
+          "category": "Choosing",
+          "provider": "Claude",
+          "rawResponse": "# Best Period Tracker Apps in 2026\n\nHere are some top options to consider:\n\n## 🏆 Top Picks\n\n### **Clue**\n- Clean, science-based interface\n- Tracks cycle, symptoms, mood, and more\n- Strong privacy focus\n- Available on iOS and Android\n\n### **Flo**\n- Very popular with a large user community\n- AI-powered predictions\n- Health insights and educational content\n- Free and premium versions\n\n### **Natural Cycles**\n- FDA-cleared as a contraceptive app\n- Uses basal body temperature data\n- Good for those avoiding hormonal birth control\n\n### **Ovia**\n- Great for those trying to conceive\n- Detailed fertility tracking\n- Also offers pregnancy tracking\n\n### **Period Tracker by GP Apps**\n- Simple and straightforward\n- Good for beginners\n- Quick logging\n\n## 💡 Things to Consider When Choosing\n- **Privacy policies** - important for health data\n- **Features you need** (just cycles vs. full health tracking)\n- **Cost** (free vs. subscription)\n- **Integration** with Apple Health or Google Health\n\n## 🔒 Privacy Note\nAlways check an app's **data sharing policies**, especially regarding reproductive health data.\n\nWould you like more details on any specific app?",
+          "detectedApps": [
+            "Flo",
+            "Natural Cycles",
+            "Ovia",
+            "Apple Health"
+          ],
+          "citationOrder": [
+            "Flo",
+            "Natural Cycles",
+            "Ovia",
+            "Apple Health"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 15,
+          "promptText": "Best period tracker app 2026",
+          "category": "Choosing",
+          "provider": "ChatGPT",
+          "rawResponse": "While I can't provide information on apps specifically released in 2026, there are several highly-rated period tracker apps available as of now that may still be relevant then. Some popular choices include:\n\n1. **Clue** - This app is known for its science-based approach and user-friendly interface, allowing you to track your cycle and symptoms effectively.\n\n2. **Flo** - In addition to period tracking, Flo provides health insights and personalized content, including information about fertility and ovulation.\n\n3. **Glow** - Glow is great for tracking periods as well as fertility, and it offers community features for sharing experiences and getting support.\n\n4. **Ovia** - Ovia is designed for women who want to track their health, including menstrual cycles, fertility, and pregnancy.\n\n5. **My Calendar** - This app offers a customizable interface and allows you to track your periods, moods, and symptoms in a straightforward way.\n\nThese apps typically have ongoing updates and improvements, so they might still be top choices in 2026. For the latest and best recommendations, you might want to check reviews and testimonials closer to that date!",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia",
+            "Glow"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Glow",
+            "Ovia"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 16,
+          "promptText": "Most private period tracker",
+          "category": "Choosing",
+          "provider": "Claude",
+          "rawResponse": "# Most Private Period Tracker Apps\n\nHere are some of the most privacy-focused period tracking options:\n\n## Top Picks for Privacy\n\n### 🥇 **Drip** (Best Overall)\n- Fully open-source\n- All data stored **locally on your device**\n- No account required\n- Available on Android (F-Droid) and iOS\n\n### **Euki**\n- Data stays on your device\n- No cloud syncing\n- Designed with privacy and reproductive health in mind\n- Has a **discreet exit button**\n\n### **Periodical** (iOS)\n- Simple, offline-only\n- No account or internet connection needed\n\n### **Clue** (with caution)\n- Has a privacy policy but **does collect some data**\n- Better than many mainstream apps\n- Based in Germany (stricter EU privacy laws)\n\n## ⚠️ Apps to Be Cautious About\n- **Flo** – has had privacy controversies\n- **Period by GP Apps** – shares data with third parties\n- Many mainstream trackers sell or share data\n\n## Key Features to Look For\n- ✅ Local storage only\n- ✅ No account required\n- ✅ Open source\n- ✅ No third-party data sharing\n- ✅ Option to delete all data\n\n**Drip** is generally considered the gold standard for privacy.\n\nWould you like more details on any of these?",
+          "detectedApps": [
+            "Flo",
+            "Drip",
+            "Euki",
+            "Periodical"
+          ],
+          "citationOrder": [
+            "Drip",
+            "Euki",
+            "Periodical",
+            "Flo"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 16,
+          "promptText": "Most private period tracker",
+          "category": "Choosing",
+          "provider": "ChatGPT",
+          "rawResponse": "If you're looking for a private period tracker, there are several options available that prioritize user privacy and data security. Here are a few recommendations:\n\n1. **Clue**: Clue allows you to track your menstrual cycle and other health-related data without selling your data to advertisers. They have a strong privacy policy and are committed to protecting your information.\n\n2. **Flo**: Flo is another popular app that offers extensive tracking features for menstrual cycles, ovulation, and overall health. They provide options for anonymous data collection, though you should check their privacy settings to ensure you're comfortable with the level of data shared.\n\n3. **Period Tracker by GP Apps**: This app is fairly simple and focuses on basic tracking features while emphasizing user privacy. It doesn’t require an online account to track your cycles.\n\n4. **Magic Cycle**: This app offers a simple and intuitive interface with a focus on privacy. You can keep your information secure and use it offline if preferred.\n\n5. **My Calendar**: This is a customizable period tracker that allows you to keep your data private. You can choose to back up your data securely if desired.\n\nAlways make sure to review the privacy policies of any app you choose to ensure it aligns with your comfort level regarding data usage and sharing. It’s also a good idea to set up app permissions according to your privacy preferences.",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 17,
+          "promptText": "Period tracker that doesn't sell my data",
+          "category": "Choosing",
+          "provider": "Claude",
+          "rawResponse": "# Period Trackers That Prioritize Privacy\n\nGreat question — this is really important given how sensitive menstrual health data can be.\n\n## Best Privacy-Focused Options\n\n### 🌟 Top Recommendations\n\n**Drip** (Android, open source)\n- Fully open source, data stays on your device\n- No account required\n- Free\n\n**Euki**\n- Designed with privacy as a core feature\n- Data stored locally, no selling to third parties\n- Created by a sexual health nonprofit\n\n**Periodical** (iOS)\n- Simple, local storage only\n- No account needed\n\n**Clue** *(with caveats)*\n- Has a stronger privacy policy than most mainstream apps\n- Based in Germany (stricter EU data laws)\n- Does collect some data, but states it doesn't sell it\n\n## 🚩 Apps Generally Worth Avoiding\n- **Flo** — faced FTC action over sharing data with Facebook/Google\n- **Glow** — past data sharing concerns\n- Most \"free\" mainstream apps that monetize through data\n\n## General Tips\n- **Avoid apps requiring account sign-up** if you want maximum privacy\n- Look for **open source** options you can verify\n- Check if data is stored **locally vs. on their servers**\n- Read the actual privacy policy, especially post-*Dobbs*\n\nWould you like more detail on any of these?",
+          "detectedApps": [
+            "Flo",
+            "Drip",
+            "Euki",
+            "Periodical",
+            "Glow"
+          ],
+          "citationOrder": [
+            "Drip",
+            "Euki",
+            "Periodical",
+            "Flo",
+            "Glow"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 17,
+          "promptText": "Period tracker that doesn't sell my data",
+          "category": "Choosing",
+          "provider": "ChatGPT",
+          "rawResponse": "If you're looking for a period tracker that prioritizes your privacy and doesn't sell your data, there are several good options to consider:\n\n1. **Clue**: Clue is known for its commitment to user privacy. They do not sell your data and offer insights based on science. The app is user-friendly and provides detailed tracking for your menstrual cycle and related symptoms.\n\n2. **My Calendar**: This app allows you to track your menstrual cycle and symptoms with an emphasis on privacy. It doesn't require an internet connection to use, which means your data remains offline.\n\n3. **Fertility Friend**: While primarily a fertility tracking app, Fertility Friend allows users to track their period as well. They are recognized for their privacy policies and ensure that user data is kept secure.\n\n4. **Eve by Glow**: Eve provides cycle tracking and is designed with privacy in mind. It’s a fun app with a community aspect but also emphasizes that your health data is yours and not for sale.\n\n5. **Cycle**: This is another privacy-focused app that allows you to track your cycle and health without the worry of your data being sold. It's user-friendly and customizable.\n\nAlways check the privacy policies and user reviews to ensure that the app meets your specific privacy needs. Additionally, look for features you might find helpful, like symptom tracking, reminders, or community forums, depending on your preferences!",
+          "detectedApps": [
+            "Glow"
+          ],
+          "citationOrder": [
+            "Glow"
+          ],
+          "clueDetected": false,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 18,
+          "promptText": "Best app for PCOS tracking",
+          "category": "Choosing",
+          "provider": "Claude",
+          "rawResponse": "# Best Apps for PCOS Tracking\n\nHere are some top options depending on what you need:\n\n## 🏆 Top Overall Picks\n\n### **Clue**\n- Great for tracking irregular cycles\n- Logs symptoms, mood, energy, and more\n- Clean, easy-to-use interface\n- Free with premium option\n\n### **Flo**\n- Popular and comprehensive\n- Tracks symptoms, weight, and hormones\n- Has a PCOS-specific health insights section\n- Good community features\n\n### **Ovia**\n- Strong health insights\n- Tracks symptoms relevant to PCOS\n- Connects with healthcare providers\n\n## 🔬 More Specialized Options\n\n### **Natural Cycles**\n- FDA-cleared\n- Good for irregular cycles\n- Temperature-based tracking\n\n### **MyFLO**\n- Created specifically with hormone health in mind\n- Good for understanding cycle phases\n\n## 📊 General Health Trackers That Complement PCOS Tracking\n\n- **MyFitnessPal** - nutrition and weight\n- **Apple Health / Google Fit** - overall metrics\n\n## What to Look for in a PCOS App\n- ✅ Irregular cycle support\n- ✅ Symptom logging (acne, hair, mood)\n- ✅ Weight and nutrition tracking\n- ✅ Lab result logging\n- ✅ Doctor-sharing features\n\n**Clue and Flo** are usually the most recommended starting points. Would you like more detail on any of these?",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Natural Cycles",
+            "Ovia",
+            "Apple Health"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Ovia",
+            "Natural Cycles",
+            "Apple Health"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 18,
+          "promptText": "Best app for PCOS tracking",
+          "category": "Choosing",
+          "provider": "ChatGPT",
+          "rawResponse": "There are several great apps for tracking PCOS (Polycystic Ovary Syndrome) symptoms, cycles, and related health metrics. Here are a few popular ones:\n\n1. **Clue**: While primarily a period tracking app, Clue allows you to log various symptoms related to PCOS, including mood changes, skin issues, and weight fluctuations. It's user-friendly and provides insights based on your data.\n\n2. **Flo**: This app not only tracks your menstrual cycle but also lets you log symptoms and offers health insights. It has a large community and articles about PCOS and women's health.\n\n3. **MyFlo**: Specifically designed for women’s hormonal health, MyFlo provides information on your menstrual cycle and helps you understand how hormonal changes may affect your body, which can be particularly useful for those with PCOS.\n\n4. **Ovia Health**: This app focuses on reproductive health but allows for detailed symptom tracking and offers personalized insights. It's particularly useful if you're considering pregnancy or managing fertility challenges associated with PCOS.\n\n5. **PCOS Tracker**: Specifically designed for women with PCOS, this app helps you track your symptoms, medication, weight, and periods, giving you a clear overview of your health.\n\nRemember that it's important to consult with your healthcare provider for personalized advice and treatment options for PCOS. Using an app can certainly help in tracking your symptoms and managing your condition more effectively!",
+          "detectedApps": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "citationOrder": [
+            "Clue",
+            "Flo",
+            "Ovia"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 19,
+          "promptText": "Best app for perimenopause",
+          "category": "Choosing",
+          "provider": "Claude",
+          "rawResponse": "# Best Apps for Perimenopause\n\nHere are some top options depending on what you're looking for:\n\n## Symptom Tracking\n- **Balance** - specifically designed for perimenopause/menopause, created with Dr. Louise Newson; very popular and comprehensive\n- **Clue** - great for tracking irregular cycles and symptoms\n- **MenoLife** - tracks symptoms, mood, sleep, and hot flashes\n\n## General Health & Hormones\n- **Midi** - connects you with menopause specialists (US-based)\n- **Gennev** - telehealth platform focused on menopause care\n- **Elektra Health** - education and care support\n\n## Sleep & Mood\n- **Calm** or **Headspace** - helpful for anxiety, sleep issues, and stress common in perimenopause\n\n## What to Consider\n- **Symptom logging** capabilities\n- **Community/forums** for support\n- **Access to specialists**\n- **Educational content**\n\n## Most Recommended\n**Balance** tends to get the highest praise specifically for perimenopause because it:\n- Tracks 48+ symptoms\n- Has strong educational resources\n- Has a large supportive community\n- Was built specifically for this life stage\n\n---\n\nWould you like more details about any of these, or are you looking for something specific like tracking, community support, or medical guidance? 😊",
+          "detectedApps": [
+            "Clue"
+          ],
+          "citationOrder": [
+            "Clue"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 19,
+          "promptText": "Best app for perimenopause",
+          "category": "Choosing",
+          "provider": "ChatGPT",
+          "rawResponse": "There are several great apps designed to help women manage symptoms and track their experiences during perimenopause. Here are a few popular options:\n\n1. **Clue**: This app is primarily a menstrual cycle tracker, but it also allows users to log symptoms related to perimenopause, such as hot flashes and mood changes. The insights can help users understand their patterns over time.\n\n2. **Menopause Health**: This app provides information and support specifically for menopause and perimenopause. It offers symptom tracking, expert advice, and relevant articles to help you navigate this phase of life.\n\n3. **Ova**: An all-in-one app for tracking menstrual cycles and menopause symptoms, Ova allows you to log various physical and emotional symptoms, which can help in managing your experience more effectively.\n\n4. **My Menopause Matters**: Developed by the North American Menopause Society, this app is great for finding resources, symptom checklists, and general information regarding menopause and perimenopause.\n\n5. **MenoPro**: This app, created by the North American Menopause Society, provides personalized recommendations based on your symptoms. It also includes information about treatment options and lifestyle strategies.\n\nThese apps can help you monitor symptoms, find support, and gain insights into your health during this transition. It might be worth trying a few to see which one fits your needs best!",
+          "detectedApps": [
+            "Clue"
+          ],
+          "citationOrder": [
+            "Clue"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 20,
+          "promptText": "Should I switch from Flo to Clue",
+          "category": "Switching",
+          "provider": "Claude",
+          "rawResponse": "# Flo vs. Clue: Should You Switch?\n\nIt really depends on your priorities! Here's a quick comparison to help you decide:\n\n## Reasons to Switch to Clue\n- **Privacy-focused** – Clue has a strong reputation for not selling your data, which matters a lot for reproductive health info\n- **Science-based** – Developed with researchers and tends to avoid pseudoscience\n- **Cleaner interface** – Many users find it more straightforward and less cluttered\n- **No pushy upsells** – Less aggressive about pushing premium features\n- **Better for cycle research** – Clue participates in actual studies\n\n## Reasons to Stay with Flo\n- **More features** – Pregnancy tracking, ovulation predictor, health insights\n- **Larger community** – Has an anonymous peer community built in\n- **More detailed health logging** – Some find it more comprehensive\n- **Familiar** – If it's working for you, switching has a learning curve\n\n## Key Consideration: Privacy\nAfter Roe v. Wade was overturned, **data privacy became a bigger concern** for period tracking apps. Clue is based in the EU and subject to GDPR, which many consider a plus for privacy protection.\n\n## Bottom Line\nIf **privacy and simplicity** are your priorities → **Clue is worth switching**\n\nIf you want **more features and detailed insights** → **Flo might still serve you better**\n\nWhat matters most to you?",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Flo",
+            "Clue"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        },
+        {
+          "promptId": 20,
+          "promptText": "Should I switch from Flo to Clue",
+          "category": "Switching",
+          "provider": "ChatGPT",
+          "rawResponse": "Deciding whether to switch from Flo to Clue really depends on what you're looking for in a period-tracking app. Here are a few points to consider:\n\n1. **Features**: Clue is known for its data-driven approach and offers various features like cycle tracking, fertility insights, and health tracking. If these align better with your needs than what Flo offers, it might be worth switching.\n\n2. **User Experience**: Some users prefer the interface and user experience of one app over the other. It could be worthwhile to test Clue for a while to see which one you find more intuitive and enjoyable to use.\n\n3. **Privacy**: Clue is often praised for its strong stance on privacy and data protection. If privacy is a significant concern for you, that might influence your decision.\n\n4. **Personalization**: Both apps offer personalized insights, but you might find that one app better caters to your specific needs in terms of health tracking, symptoms, or cycle predictions.\n\n5. **Cost**: Check the pricing models for both apps. Clue has a free version, but it also offers a paid version with additional features. Make sure you understand what features are included in each tier.\n\nIf you’re really curious, you could try downloading Clue while keeping Flo, and see which one you prefer based on your experience over a month or two. Ultimately, it’s about what works best for you!",
+          "detectedApps": [
+            "Clue",
+            "Flo"
+          ],
+          "citationOrder": [
+            "Flo",
+            "Clue"
+          ],
+          "clueDetected": true,
+          "links": [],
+          "clueLinked": false
+        }
+      ]
     }
   ]
 }
