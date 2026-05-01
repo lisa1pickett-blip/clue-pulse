@@ -56,14 +56,19 @@ export function parseResponse(response: string): ParseResult {
 
     if (app.name === "Clue") {
       const clueMatches = [...lower.matchAll(/\bclue\b/g)];
-      const disambiguators = ["app", "period", "tracker", "cycle", "health"];
+      const disambiguators = [
+        "app", "period", "tracker", "tracking", "cycle", "health",
+        "menstrual", "fertility", "ovulat", "priv", "recommend",
+        "popular", "feature", "calendar", "symptom", "data",
+      ];
       const otherAppNames = TRACKED_APPS.filter((a) => a.name !== "Clue").map(
         (a) => a.name.toLowerCase()
       );
 
       for (const match of clueMatches) {
-        const start = Math.max(0, match.index! - 50);
-        const end = Math.min(lower.length, match.index! + 50);
+        // 150-char window avoids off-by-one misses on longer phrases
+        const start = Math.max(0, match.index! - 150);
+        const end = Math.min(lower.length, match.index! + 150);
         const window = lower.slice(start, end);
 
         const hasDisambiguator = disambiguators.some((d) => window.includes(d));
